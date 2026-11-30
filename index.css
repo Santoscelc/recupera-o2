@@ -1,0 +1,93 @@
+
+/* Configurações gerais */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #245b91;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Título */
+h1 {
+    font-size: 30px;
+}
+
+/* Menu */
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+/* Conteúdo principal */
+main {
+    background-color: white;
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+/* Subtítulos */
+h2 {
+    color: #245b91;
+}
+
+/* Imagens */
+img {
+    width: 80%;
+    max-width: 600px;
+    border-radius: 12px;
+    margin: 15px;
+}
+
+/* Parágrafos */
+p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* Lista */
+ul {
+    text-align: left;
+    line-height: 2;
+}
+
+/* Botão */
+.botao {
+    display: inline-block;
+    background-color: #245b91;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin: 15px;
+}
+
+.botao:hover {
+    background-color: #163c63;
+}
+
+/* Rodapé */
+footer {
+    background-color: #245b91;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
